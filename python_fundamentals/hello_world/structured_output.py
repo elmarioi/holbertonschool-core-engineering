@@ -3,7 +3,7 @@
 language = "Python"
 version = 3
 pi_approx = 3.14243
-computation_valid  = 4 > 3
+computation_valid = 4 > 3
 
 
 print(f"Language: {language}")
